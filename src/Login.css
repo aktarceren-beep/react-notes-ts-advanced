@@ -1,0 +1,22 @@
+/* Login.css */
+
+.login-title {
+  color: #ffffff !important; /* Beyaz renk */
+  font-size: 35px !important;
+  font-weight: 700 !important;
+  text-align: center;
+  text-shadow: 2px 2px 4px #000000;
+  margin-bottom: 20px;
+}
+
+
+
+.login-form {
+  background: rgba(255, 255, 255, 0.05) !important; 
+  backdrop-filter: blur(15px); 
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8); 
+  padding: 40px;
+  border-radius: 20px;
+}
